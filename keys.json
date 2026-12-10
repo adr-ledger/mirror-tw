@@ -1,0 +1,17 @@
+{
+  "format": "adrl-mirror/1",
+  "keys": [
+    {
+      "key_id": "adrl-tw-anchor",
+      "alg": "Ed25519",
+      "public_key": "KPZhiW7CcCk6sZYkWsneyrcH-iwi__ROuaMIyzCxOiQ",
+      "purpose": "region_sth",
+      "key_protection": {
+        "level": "SOFTWARE",
+        "module": "FIPS 140-2 Level 1",
+        "provider": "Google Cloud KMS",
+        "key_version": "projects/adrl-prod-tw/locations/asia-east1/keyRings/adrl-tw/cryptoKeys/adrl-tw-anchor/cryptoKeyVersions/1"
+      }
+    }
+  ]
+}
