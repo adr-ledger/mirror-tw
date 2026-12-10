@@ -5,12 +5,26 @@
       "key_id": "adrl-tw-anchor",
       "alg": "Ed25519",
       "public_key": "KPZhiW7CcCk6sZYkWsneyrcH-iwi__ROuaMIyzCxOiQ",
+      "fingerprint": "92f05acdde033fc027129359e15a827f84be01504b6c9ff9ab539663c46e188b",
       "purpose": "region_sth",
       "key_protection": {
         "level": "SOFTWARE",
         "module": "FIPS 140-2 Level 1",
         "provider": "Google Cloud KMS",
         "key_version": "projects/adrl-prod-tw/locations/asia-east1/keyRings/adrl-tw/cryptoKeys/adrl-tw-anchor/cryptoKeyVersions/1"
+      }
+    },
+    {
+      "key_id": "adrl-tw-2026a",
+      "alg": "Ed25519",
+      "public_key": "RzKA2pZ-IEdeoitp_Q3VfeUBEmHHEi-Vf0ucaL1lX20",
+      "fingerprint": "63b7df8cd3141fabb1625539ebe2f846e489292e0fa8244435628f45beb65a63",
+      "purpose": "log",
+      "key_protection": {
+        "level": "SOFTWARE",
+        "module": "FIPS 140-2 Level 1",
+        "provider": "Google Cloud KMS",
+        "key_version": "projects/adrl-prod-tw/locations/asia-east1/keyRings/adrl-tw/cryptoKeys/adrl-tw-log/cryptoKeyVersions/1"
       }
     }
   ]
