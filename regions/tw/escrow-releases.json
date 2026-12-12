@@ -3,9 +3,92 @@
   "region": "tw",
   "log_id": "lg_x4i6xg2orgdwemld",
   "head": {
-    "size": 0,
-    "head_hash": "0000000000000000000000000000000000000000000000000000000000000000"
+    "size": 3,
+    "head_hash": "0ad193ff326a75b312d2cefd03069fc932acc5a6ad60d705bc367cbc63b72faf"
   },
-  "events": [],
-  "updated_at": "2026-12-12T16:03:02.487Z"
+  "events": [
+    {
+      "event": {
+        "spec": "adr-ledger/0.1",
+        "type": "custody_event",
+        "log_id": "lg_x4i6xg2orgdwemld",
+        "seq": 0,
+        "prev_event_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+        "recorded_at": "2026-12-12T16:44:35.653Z",
+        "event_type": "escrow_layer_key_registered",
+        "actor": {
+          "kind": "operator"
+        },
+        "parties": [],
+        "body": {
+          "layer": "operator",
+          "key_id": "217929a6af5d913de320eb78c96281512920e62d359feafab112a6a91cd65de5",
+          "public_key": "_AcP097YxswLJzrFc-ya5DjxQQaw-zn-ZAJDOKar-lc",
+          "label": "operator layer 2026-12",
+          "seal_kms_key": "projects/adrl-prod-tw/locations/asia-east1/keyRings/adrl-tw/cryptoKeys/adrl-tw-escrow-operator-seal"
+        }
+      },
+      "event_hash": "bc5d8568f45098812ad1f97bfa240ec72b4914692bdc4447c8a93cb4633d5177",
+      "signature": {
+        "key_id": "adrl-tw-2026a",
+        "alg": "Ed25519",
+        "value": "X0BV1qlHJu1AM63Gx-ekCawkEtXELg2Sh3PrqDFRSdZGbuA2XCL4sguQ01KB7lzOx20M3wE9zAPfe42ocA9wBA"
+      }
+    },
+    {
+      "event": {
+        "spec": "adr-ledger/0.1",
+        "type": "custody_event",
+        "log_id": "lg_x4i6xg2orgdwemld",
+        "seq": 1,
+        "prev_event_hash": "bc5d8568f45098812ad1f97bfa240ec72b4914692bdc4447c8a93cb4633d5177",
+        "recorded_at": "2026-12-12T16:44:36.386Z",
+        "event_type": "escrow_layer_key_registered",
+        "actor": {
+          "kind": "operator"
+        },
+        "parties": [],
+        "body": {
+          "layer": "custodian",
+          "key_id": "1bc26a401d85b96b6ff30a3655f39cae3d8a709395277b08e157dca2ee81e57e",
+          "public_key": "Ll4MmiMwMH3_dcjeDDFpPvp8dOanI1iJsg85twKBJkk",
+          "label": "custodian layer (ADR-managed, transitional) 2026-12",
+          "seal_kms_key": "projects/adrl-prod-tw/locations/asia-east1/keyRings/adrl-tw-escrow-custodian/cryptoKeys/adrl-tw-escrow-custodian-seal"
+        }
+      },
+      "event_hash": "de4f3820ad07f16114c1607512b53247ea4a92bc14ff44c3567226790149824c",
+      "signature": {
+        "key_id": "adrl-tw-2026a",
+        "alg": "Ed25519",
+        "value": "cMUyqsYrZN3jBiIudUGoU-da7Kpbc7C8x9u-G_PDJpnyyOqjeVVGO1l-Nzv6ZUNWbxFIWczQZKhaEEci_RT8BQ"
+      }
+    },
+    {
+      "event": {
+        "spec": "adr-ledger/0.1",
+        "type": "custody_event",
+        "log_id": "lg_x4i6xg2orgdwemld",
+        "seq": 2,
+        "prev_event_hash": "de4f3820ad07f16114c1607512b53247ea4a92bc14ff44c3567226790149824c",
+        "recorded_at": "2026-12-12T16:47:39.692Z",
+        "event_type": "escrow_release_approver_registered",
+        "actor": {
+          "kind": "operator"
+        },
+        "parties": [],
+        "body": {
+          "approver_id": "ap_l73jjkddbaqvzh2d",
+          "public_key": "iTMyZ0k80O7O9-lJgPOQaPK_jxf6-zDHZIcCujIn9Lo",
+          "label": "陳哲瑋（營運者，過渡期單一核准人）"
+        }
+      },
+      "event_hash": "0ad193ff326a75b312d2cefd03069fc932acc5a6ad60d705bc367cbc63b72faf",
+      "signature": {
+        "key_id": "adrl-tw-2026a",
+        "alg": "Ed25519",
+        "value": "1mNSZOfAPMQVDEwF52RBmuWhEmQWRtz42vk3mP2FVaf4MaeBa3484RsJgIncBlGgZII5oihqRG2Ss5ZE319TDg"
+      }
+    }
+  ],
+  "updated_at": "2026-12-12T18:30:16.084Z"
 }
