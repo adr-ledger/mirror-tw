@@ -3,8 +3,8 @@
   "region": "tw",
   "log_id": "lg_x4i6xg2orgdwemld",
   "head": {
-    "size": 3,
-    "head_hash": "0ad193ff326a75b312d2cefd03069fc932acc5a6ad60d705bc367cbc63b72faf"
+    "size": 4,
+    "head_hash": "63a6c8e2a63a249817960ac3d52436d3f150bce3e5c6084aedcdd8d25877e803"
   },
   "events": [
     {
@@ -88,7 +88,48 @@
         "alg": "Ed25519",
         "value": "1mNSZOfAPMQVDEwF52RBmuWhEmQWRtz42vk3mP2FVaf4MaeBa3484RsJgIncBlGgZII5oihqRG2Ss5ZE319TDg"
       }
+    },
+    {
+      "event": {
+        "spec": "adr-ledger/0.1",
+        "type": "custody_event",
+        "log_id": "lg_x4i6xg2orgdwemld",
+        "seq": 3,
+        "prev_event_hash": "0ad193ff326a75b312d2cefd03069fc932acc5a6ad60d705bc367cbc63b72faf",
+        "recorded_at": "2026-12-13T08:33:42.765Z",
+        "event_type": "escrow_release_logged",
+        "actor": {
+          "kind": "operator"
+        },
+        "parties": [],
+        "body": {
+          "core": {
+            "release_id": "rl_pl4hwn3hxwjkr6hq",
+            "kind": "release",
+            "trigger": "court_letter",
+            "authorization_sha256": "4a82c747823958c2c4380ada586741e562059ca4ff5c953a911cd5928dd3e3a8",
+            "record_hashes": [
+              "0edc6da0f3ea0d70a4ed1662597be8ae149d0162c9ad7d03ad1bc57cd1894dfa"
+            ],
+            "target_key_id": "9294fa9f8e7fd7d43345ce1381bddd3269a8cc2c9032f46957d74e2b22b600c4"
+          },
+          "approvers": [
+            "ap_l73jjkddbaqvzh2d"
+          ],
+          "region": "tw",
+          "approver_count": 1,
+          "approvals_required": 1,
+          "single_approver_disclosed": "2026-12-13",
+          "source_document_sha256": "faec8a4a9d4f9ae881abea80b7f096ffa79a8e31dcc5e4371fde9770592e43c0"
+        }
+      },
+      "event_hash": "63a6c8e2a63a249817960ac3d52436d3f150bce3e5c6084aedcdd8d25877e803",
+      "signature": {
+        "key_id": "adrl-tw-2026a",
+        "alg": "Ed25519",
+        "value": "4KiUF0jUQSO8Cp_XEKm7KKJfmxfJSbgthmesQus4ajPoBd6BcsEBO7KwvsImDCblwa1QvZbnsENDUpUpsd2wCA"
+      }
     }
   ],
-  "updated_at": "2026-12-13T07:49:49.557Z"
+  "updated_at": "2026-12-13T08:57:48.710Z"
 }
