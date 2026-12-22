@@ -1,8 +1,8 @@
 {
   "format": "adrl-mirror/1",
   "region": "tw",
-  "latest_tree_size": 7,
-  "latest": "regions/tw/sth/000000000007.json",
+  "latest_tree_size": 8,
+  "latest": "regions/tw/sth/000000000008.json",
   "keys": "keys.json",
-  "updated_at": "2026-12-13T08:57:50.209Z"
+  "updated_at": "2026-12-22T09:46:46.161Z"
 }
