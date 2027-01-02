@@ -1,0 +1,15 @@
+{
+  "format": "adrl-mirror/1",
+  "region": "tw",
+  "tree_size": 13,
+  "root_hash": "9bbfe7b52aa764f3608c53fd265c7a3c3212fc58695947f8615fff1076f1231f",
+  "status": "pending",
+  "calendars_ok": [
+    "https://alice.btc.calendar.opentimestamps.org",
+    "https://bob.btc.calendar.opentimestamps.org",
+    "https://finney.calendar.eternitywall.com"
+  ],
+  "bitcoin": null,
+  "version": 1,
+  "updated_at": "2027-01-02T05:55:42.462Z"
+}
